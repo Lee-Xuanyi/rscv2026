@@ -1,0 +1,1 @@
+OPEN+160. Own train/val/test 112/28/20. Added 89 train images from TWD coins v1 by albert-32gcg, https://universe.roboflow.com/albert-32gcg/twd-coins-0u8ee/dataset/1 CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ Polygons boxed, duplicate boxes and one unlabeled image excluded.

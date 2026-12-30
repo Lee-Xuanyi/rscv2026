@@ -1,0 +1,4818 @@
+{
+  "status": "REVIEW_PARTITIONS",
+  "target": "0x101000016010407",
+  "subgraphs": [
+    {
+      "device": "USER",
+      "fingerprint": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "Coins__input_0_fix",
+          "dims": [
+            1,
+            640,
+            640,
+            3
+          ],
+          "fix_point": 6
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__input_0_fix",
+          "dims": [
+            1,
+            640,
+            640,
+            3
+          ],
+          "fix_point": 6
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv0__3639_fix",
+          "dims": [
+            1,
+            320,
+            320,
+            16
+          ],
+          "fix_point": 2
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv0__3639_fix",
+          "dims": [
+            1,
+            320,
+            320,
+            16
+          ],
+          "fix_point": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act1__3640_fix",
+          "dims": [
+            1,
+            320,
+            320,
+            16
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv0__3639_fix",
+          "dims": [
+            1,
+            320,
+            320,
+            16
+          ],
+          "fix_point": 2
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act1__3640_fix",
+          "dims": [
+            1,
+            320,
+            320,
+            16
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv2__3660_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            32
+          ],
+          "fix_point": 1
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv2__3660_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            32
+          ],
+          "fix_point": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act3__3661_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            32
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act3__3661_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            32
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv2__3660_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            32
+          ],
+          "fix_point": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv4b__3702_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 2
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv4a__3681_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 1
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv4b__3702_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act5b__3703_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act5b__3703_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv4b__3702_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv6__3723_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 2
+        },
+        {
+          "name": "Coins__Coins_input_7_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 3
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv6__3723_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act7__3724_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act7__3724_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv6__3723_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv8__3744_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 3
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv8__3744_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act9__3745_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv4a__3681_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act5a__3682_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv4a__3681_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 1
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act5a__3682_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_input_7_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 3
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv8__3744_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 3
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act9__3745_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            16
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv10__3770_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            32
+          ],
+          "fix_point": 3
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv10__3770_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            32
+          ],
+          "fix_point": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act11__3771_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            32
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv10__3770_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            32
+          ],
+          "fix_point": 3
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act11__3771_fix",
+          "dims": [
+            1,
+            160,
+            160,
+            32
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv12__3791_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv12__3791_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act13__3792_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv12__3791_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act13__3792_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv14a__3812_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv14b__3833_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv14b__3833_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act15b__3834_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv14b__3833_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act15b__3834_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_input_17_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv16__3854_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv16__3854_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act17__3855_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv16__3854_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act17__3855_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv18__3875_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv18__3875_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act19__3876_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv18__3875_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_input_17_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act19__3876_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_input_21_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv20__3898_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv20__3898_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act21__3899_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv20__3898_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act21__3899_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv22__3919_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv22__3919_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act23__3920_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv14a__3812_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act15a__3813_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act15a__3813_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_input_17_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "Coins__Coins_input_21_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv22__3919_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act23__3920_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv14a__3812_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv24__3945_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv24__3945_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act25__3946_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv24__3945_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act25__3946_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_input_27_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv26__3966_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv26__3966_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act27__3967_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv26__3966_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act27__3967_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv28a__3987_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv28b__4008_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv28b__4008_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act29b__4009_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv28b__4008_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act29b__4009_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_input_31_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv30__4029_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv30__4029_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act31__4030_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv30__4029_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act31__4030_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv32__4050_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv32__4050_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act33__4051_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act33__4051_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv32__4050_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_input_31_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv34__4073_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_input_35_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv34__4073_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act35__4074_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act35__4074_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv34__4073_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv36__4094_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv36__4094_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act37__4095_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv28a__3987_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act29a__3988_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act29a__3988_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_input_31_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "Coins__Coins_input_35_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv36__4094_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act37__4095_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv28a__3987_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv38__4120_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv38__4120_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act39__4121_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act39__4121_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv38__4120_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv40__4141_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_input_41_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 5
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv40__4141_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act41__4142_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act41__4142_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv40__4141_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv42b__4183_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv42a__4162_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv42b__4183_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act43b__4184_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act43b__4184_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv42b__4183_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv44__4204_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_input_45_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 5
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv44__4204_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act45__4205_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act45__4205_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv44__4204_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv46__4225_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 3
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv46__4225_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act47__4226_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv42a__4162_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act43a__4163_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_input_45_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv46__4225_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 3
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act47__4226_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act43a__4163_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv42a__4162_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv48__4251_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 3
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv48__4251_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act49__4252_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act49__4252_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv48__4251_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv50__4272_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 3
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv50__4272_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act51__4273_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act51__4273_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv50__4272_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv55__4338_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv55__4338_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act56__4339_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act56__4339_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv55__4338_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_input_41_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv57b__4388_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv57a__4367_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_v81_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 5
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv57b__4388_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act58b__4389_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act58b__4389_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv57b__4388_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv59__4409_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_input_57_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 5
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv59__4409_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act60__4410_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act60__4410_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv59__4409_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv61__4430_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv61__4430_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act62__4431_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv57a__4367_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act58a__4368_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act62__4431_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv57a__4367_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act58a__4368_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_input_57_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv61__4430_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv63__4454_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv63__4454_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act64__4455_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv63__4454_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_input_27_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act64__4455_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv65b__4504_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_v96_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv65a__4483_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv65b__4504_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act66b__4505_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act66b__4505_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv65b__4504_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv67__4525_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "Coins__Coins_input_65_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 5
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv67__4525_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act68__4526_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv67__4525_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act68__4526_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv69__4546_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 5
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv69__4546_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act70__4547_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv65a__4483_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act66a__4484_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv65a__4483_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act66a__4484_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_input_65_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv69__4546_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act70__4547_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            32
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv71__4570_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv71__4570_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act72__4571_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv71__4570_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act72__4571_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv73__4591_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv98__4916_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            80
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv93__4855_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv98__4916_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            80
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act99__4917_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            80
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv93__4855_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act94__4856_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv93__4855_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act94__4856_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv95__4876_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 2
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv95__4876_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act96__4877_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv95__4876_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 2
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act96__4877_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv97__4897_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 3
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv97__4897_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv97__4897_fix_",
+          "dims": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fix_point": null
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv73__4591_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act74__4592_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv98__4916_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            80
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act99__4917_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            80
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv100__4937_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            80
+          ],
+          "fix_point": 3
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv100__4937_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            80
+          ],
+          "fix_point": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act101__4938_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            80
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act101__4938_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            80
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv100__4937_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            80
+          ],
+          "fix_point": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv102__4958_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            4
+          ],
+          "fix_point": 2
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv102__4958_fix",
+          "dims": [
+            1,
+            80,
+            80,
+            4
+          ],
+          "fix_point": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv102__4958_fix_",
+          "dims": [
+            1,
+            80,
+            80,
+            4
+          ],
+          "fix_point": null
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_v96_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act74__4592_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv73__4591_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv75a__4615_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv75b__4636_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv75b__4636_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act76b__4637_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv75b__4636_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act76b__4637_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_input_75_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv77__4657_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv77__4657_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act78__4658_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act78__4658_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv77__4657_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv79__4678_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv79__4678_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act80__4679_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv75a__4615_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act76a__4616_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv79__4678_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act80__4679_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv75a__4615_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act76a__4616_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_input_75_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv81__4702_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv81__4702_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act82__4703_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act82__4703_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv81__4702_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv103__4977_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv83__4723_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv108__5038_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            80
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv83__4723_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act84__4724_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv108__5038_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            80
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act109__5039_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            80
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act109__5039_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            80
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv108__5038_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            80
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv110__5059_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            80
+          ],
+          "fix_point": 3
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv110__5059_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            80
+          ],
+          "fix_point": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act111__5060_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            80
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv110__5059_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            80
+          ],
+          "fix_point": 3
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act111__5060_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            80
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv112__5080_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            4
+          ],
+          "fix_point": 3
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv112__5080_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            4
+          ],
+          "fix_point": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv112__5080_fix_",
+          "dims": [
+            1,
+            40,
+            40,
+            4
+          ],
+          "fix_point": null
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv103__4977_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act104__4978_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv103__4977_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act104__4978_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv105__4998_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 3
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv105__4998_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act106__4999_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv105__4998_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 3
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act106__4999_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv107__5019_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 3
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv107__5019_fix",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv107__5019_fix_",
+          "dims": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fix_point": null
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_v81_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act84__4724_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv83__4723_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv85a__4747_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv85b__4768_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv85b__4768_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act86b__4769_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv85b__4768_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act86b__4769_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_input_85_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv87__4789_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv87__4789_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act88__4790_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv87__4789_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act88__4790_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv89__4810_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv89__4810_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act90__4811_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv85a__4747_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act86a__4748_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act86a__4748_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_input_85_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv89__4810_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act90__4811_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv85a__4747_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv91__4834_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 4
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv91__4834_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act92__4835_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act92__4835_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv91__4834_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv118__5160_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            80
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv113__5099_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            64
+          ],
+          "fix_point": 3
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv118__5160_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            80
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act119__5161_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            80
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act119__5161_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            80
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "Coins__Coins_Conv2d_conv118__5160_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            80
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv120__5181_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            80
+          ],
+          "fix_point": 1
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv120__5181_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            80
+          ],
+          "fix_point": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act121__5182_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            80
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv120__5181_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            80
+          ],
+          "fix_point": 1
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act121__5182_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            80
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv122__5202_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            4
+          ],
+          "fix_point": 3
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv122__5202_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            4
+          ],
+          "fix_point": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv122__5202_fix_",
+          "dims": [
+            1,
+            20,
+            20,
+            4
+          ],
+          "fix_point": null
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv113__5099_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            64
+          ],
+          "fix_point": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act114__5100_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv113__5099_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            64
+          ],
+          "fix_point": 3
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act114__5100_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            64
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv115__5120_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            64
+          ],
+          "fix_point": 3
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv115__5120_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            64
+          ],
+          "fix_point": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Sigmoid_act116__5121_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            64
+          ],
+          "fix_point": 7
+        }
+      ]
+    },
+    {
+      "device": "DPU",
+      "fingerprint": "0x101000016010407",
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv115__5120_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            64
+          ],
+          "fix_point": 3
+        },
+        {
+          "name": "Coins__Coins_Sigmoid_act116__5121_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            64
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv117__5141_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            64
+          ],
+          "fix_point": 3
+        }
+      ]
+    },
+    {
+      "device": "CPU",
+      "fingerprint": null,
+      "inputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv117__5141_fix",
+          "dims": [
+            1,
+            20,
+            20,
+            64
+          ],
+          "fix_point": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Coins__Coins_Conv2d_conv117__5141_fix_",
+          "dims": [
+            1,
+            20,
+            20,
+            64
+          ],
+          "fix_point": null
+        }
+      ]
+    }
+  ],
+  "board_tested": false,
+  "postprocessing": "CPU: DFL 16, sigmoid, NMS, denomination sum. Verify tensor names and order.",
+  "strides": [
+    8,
+    16,
+    32
+  ],
+  "values_by_id": [
+    1,
+    10,
+    5,
+    50
+  ],
+  "confidence": 0.25,
+  "iou": 0.5,
+  "agnostic_nms": true,
+  "shape": [
+    1,
+    3,
+    640,
+    640
+  ],
+  "input": "letterbox 114 RGB scaled to 0..1, apply compiled tensor quantization and layout"
+}
